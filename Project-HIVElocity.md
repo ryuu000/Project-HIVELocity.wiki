@@ -7,12 +7,12 @@ Our Vision:
 
 Extend the utility of Hive and build applications that solve meaningful real world problems. We have two applications at the moment and one in early alpha phase.
 
-Alef Dapp
+Alef Dapp:
 
 This application is a social exchange marketplace and a time bank, it wil help the bloggers gain more visibility to their work. It also has a bot which can be trained to evolve and learn, and in exchange gain rewards for users. 
 
 
-Soukx Dapp
+Soukx Dapp:
 
 This application is a decentralized version of amazon. A massive online retail marketplace with dedicated services, offers and discounts. 
 
