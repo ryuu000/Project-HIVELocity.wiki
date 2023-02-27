@@ -18,5 +18,5 @@ This application is a decentralized version of amazon. A massive online retail m
 
 
 
-Please note both applications are also metaverse inutive, that is they can also be hosted inside a metaverse project.
+Please note both applications are also metaverse inutive, that is they can also be hosted inside a metaverse project. They also can be connected to various chains outside Hive, using our custom api connector mini dapp. 
 
